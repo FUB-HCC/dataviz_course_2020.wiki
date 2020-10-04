@@ -4,6 +4,8 @@ Official course website: https://www.mi.fu-berlin.de/en/inf/groups/hcc/teaching/
 
 Whiteboard page: https://mycampus.imp.fu-berlin.de/portal/directtool/8b2ff7d3-4865-4f5c-af57-3d7fd6a6e98e/
 
+John Snow's Map: http://yalemaps.maps.arcgis.com/apps/PublicInformation/index.html?appid=d7deb67f810d46dfacb80ff80ac224e9 
+
 ### Video: Hans Rosling: 200 years in 4 minutes
 
 Watch the video: https://www.youtube.com/watch?v=Z8t4k0Q8e8Y
