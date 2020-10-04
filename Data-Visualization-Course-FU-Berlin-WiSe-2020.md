@@ -1,6 +1,6 @@
 ## Links for the lecture on 5 Oct 2020
 
-Official course website: https://www.mi.fu-berlin.de/en/inf/groups/hcc/teaching/winter_term_2019-20/course_data_visualization.html 
+Official course website: https://www.mi.fu-berlin.de/en/inf/groups/hcc/teaching/winter_term_2020_21/course_data_visualization.html
 
 Whiteboard page: https://mycampus.imp.fu-berlin.de/portal/directtool/8b2ff7d3-4865-4f5c-af57-3d7fd6a6e98e/
 
