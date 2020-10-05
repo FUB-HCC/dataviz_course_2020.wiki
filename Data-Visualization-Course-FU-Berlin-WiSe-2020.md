@@ -1,4 +1,4 @@
-## Tutorial on 5 Oct 2020
+### [Tutorial 1, 5 Oct 2020](tutorial-1/index)
 
 Data Source: https://ourworldindata.org/coronavirus
 Codebook: https://github.com/owid/covid-19-data/blob/master/public/data/owid-covid-codebook.csv
