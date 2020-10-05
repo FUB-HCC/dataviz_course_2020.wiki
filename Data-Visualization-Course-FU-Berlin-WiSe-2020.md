@@ -38,4 +38,6 @@ Answer the following questions:
 
 
 6. What did you learn from the animated visualization? Do you see this visualization as a valuable source of information?
-* Answer
+* Correlation between income and health
+* "Bubble" visualization shows the impact on population well
+* Animation shows change, but you can also look at snapshot for every year
