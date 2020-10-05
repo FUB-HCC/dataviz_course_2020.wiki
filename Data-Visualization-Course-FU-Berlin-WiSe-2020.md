@@ -3,6 +3,8 @@
 Data Source: https://ourworldindata.org/coronavirus
 Codebook: https://github.com/owid/covid-19-data/blob/master/public/data/owid-covid-codebook.csv
 
+Download: https://github.com/owid/covid-19-data/tree/master/public/data
+
 ### Line Chart: Worldwide trend of new COVID-19 cases
 
 ### Line Chart:
