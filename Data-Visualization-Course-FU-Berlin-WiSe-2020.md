@@ -26,7 +26,7 @@ Download: https://github.com/owid/covid-19-data/tree/master/public/data
 ### Line Chart: Compare new cases in Germany, France, Austria, Netherlands
 
 ### Bar chart: Compare overall deaths per European country as bar chart
-Calculated Field: "Above avg deaths" `sum([New Deaths])>WINDOW_AVG(SUM([Total Deaths]))`
+Calculated Field: "Above avg deaths" `sum([New Deaths])>WINDOW_AVG(SUM([New Deaths]))`
 
 ## Links for the lecture on 5 Oct 2020
 
