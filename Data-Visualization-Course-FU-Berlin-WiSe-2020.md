@@ -13,8 +13,14 @@ Watch the video: https://www.youtube.com/watch?v=Z8t4k0Q8e8Y
 Answer the following questions:
 
 1. What information does the the visualization ("Gapminder") represent and how?
+* Answer
 2. What happened in the second half of the 20st century?
+* Answer
 3. How is the situation in 2009?
+* Answer
 4. What does Rosling show with the example of Shanghai?
+* Answer
 5. After Rosling, what is the main learning over 200 years?
+* Answer
 6. What did you learn from the animated visualization? Do you see this visualization as a valuable source of information?
+* Answer
