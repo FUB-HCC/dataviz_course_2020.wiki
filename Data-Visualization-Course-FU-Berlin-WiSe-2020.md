@@ -24,7 +24,10 @@ Answer the following questions:
 * 70s: countries in Asia and Latin America started to catch up
 
 3. How is the situation in 2009?
-* Answer
+* Overall, health & richness were higher for all countries
+* Most countries are in the middle range of health & richness
+* But huge differences
+
 4. What does Rosling show with the example of Shanghai?
 * Answer
 5. After Rosling, what is the main learning over 200 years?
