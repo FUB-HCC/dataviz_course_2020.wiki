@@ -9,7 +9,7 @@ Download: https://github.com/owid/covid-19-data/tree/master/public/data
 
 ### Line Chart: Compare new cases in Germany, France, Austria, Netherlands
 
-### Bar chart: 
+### Bar chart: Compare overall deaths per European country as bar chart
 
 ## Links for the lecture on 5 Oct 2020
 
