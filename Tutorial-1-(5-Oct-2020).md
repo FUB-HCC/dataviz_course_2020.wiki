@@ -5,19 +5,12 @@ Download: https://github.com/owid/covid-19-data/tree/master/public/data
 
 ### Line Chart: Worldwide trend of total COVID-19 cases
 * Download data: https://github.com/owid/covid-19-data/tree/master/public/data
-
 * Tableau: Load data (CSV -> Text file) 
-
 * Data Source: Show fields
-
 * Select “Sheet 1”
-
 * “Date” -> Columns, “Exact Date”
-
 * “Total Cases” -> Rows
-
 * Line Chart
-
 * Analytics -> Trend Line, Average Line, linear
 
 
