@@ -20,7 +20,9 @@ Answer the following questions:
 * animation: time in years
 
 2. What happened in the second half of the 20st century?
-* Answer
+* Former colonies that became independent got “healthier”
+* 70s: countries in Asia and Latin America started to catch up
+
 3. How is the situation in 2009?
 * Answer
 4. What does Rosling show with the example of Shanghai?
