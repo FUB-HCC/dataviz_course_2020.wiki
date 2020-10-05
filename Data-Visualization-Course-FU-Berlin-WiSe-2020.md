@@ -33,6 +33,9 @@ Answer the following questions:
 * Averages of large countries can be misleading
 
 5. After Rosling, what is the main learning over 200 years?
-* Answer
+* Huge gap between the West and the rest is closing
+* “Everyone can make it to the healthy, wealthy corner”
+
+
 6. What did you learn from the animated visualization? Do you see this visualization as a valuable source of information?
 * Answer
