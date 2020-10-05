@@ -41,4 +41,4 @@ Answer the following questions:
 * Correlation between income and health
 * "Bubble" visualization shows the impact on population well
 * Animation shows change, but you can also look at snapshot for every year
-* Vis is quite limited to the exact point he wants to make
+* Vis is quite limited to the exact point he wants to make (one perspective)
