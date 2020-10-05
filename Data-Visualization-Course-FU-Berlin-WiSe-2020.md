@@ -1,3 +1,8 @@
+## Tutorial on 5 Oct 2020
+
+Data Source: https://ourworldindata.org/coronavirus
+Codebook: https://github.com/owid/covid-19-data/blob/master/public/data/owid-covid-codebook.csv
+
 ## Links for the lecture on 5 Oct 2020
 
 Official course website: https://www.mi.fu-berlin.de/en/inf/groups/hcc/teaching/winter_term_2020_21/course_data_visualization.html
