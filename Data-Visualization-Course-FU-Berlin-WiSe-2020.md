@@ -29,7 +29,9 @@ Answer the following questions:
 * But huge differences
 
 4. What does Rosling show with the example of Shanghai?
-* Answer
+* Shanghai omparable health & wealth as Italy
+* Averages of large countries can be misleading
+
 5. After Rosling, what is the main learning over 200 years?
 * Answer
 6. What did you learn from the animated visualization? Do you see this visualization as a valuable source of information?
