@@ -13,7 +13,12 @@ Watch the video: https://www.youtube.com/watch?v=Z8t4k0Q8e8Y
 Answer the following questions:
 
 1. What information does the the visualization ("Gapminder") represent and how?
-* Answer
+* 2d scatter plot
+* x-axis: median income in USD
+* y-axis: lifespan in years
+* bubble size: population
+* animation: time in years
+
 2. What happened in the second half of the 20st century?
 * Answer
 3. How is the situation in 2009?
