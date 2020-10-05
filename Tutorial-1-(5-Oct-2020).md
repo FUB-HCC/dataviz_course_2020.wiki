@@ -3,6 +3,8 @@ Codebook: https://github.com/owid/covid-19-data/blob/master/public/data/owid-cov
 
 Download: https://github.com/owid/covid-19-data/tree/master/public/data
 
+Project file: https://box.fu-berlin.de/s/AdkbnnsqekpRDpF
+
 ### Line Chart: Worldwide trend of total COVID-19 cases
 * Download data: https://github.com/owid/covid-19-data/tree/master/public/data
 * Tableau: Load data (CSV -> Text file) 
