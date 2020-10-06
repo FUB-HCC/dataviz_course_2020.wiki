@@ -1,4 +1,4 @@
-A Tour Through the Visualization Zoo
+## A Tour Through the Visualization Zoo
 
 Read the article: https://homes.cs.washington.edu/~jheer/files/zoo/
 In groups, focus on one of the sections:
