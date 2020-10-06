@@ -9,6 +9,14 @@ Download: https://github.com/owid/covid-19-data/tree/master/public/data
 Project file: https://box.fu-berlin.de/s/CeFr46cMDpMBfdx
 
 1. Average COVID-19 cases vs. population density
+* Location -> Filters: exclude world
+* Population Density -> Columns, AVG
+* New Cases Per Million -> Rows, AVG
+* Exclude “World”: right click on symbol, "exclude"
+* Continent -> Marks “Color”
+* Use filled circles: Marks | Shape -> fill
+* Limit to biggest countries: Population -> filter AVG > 5000000
+
 2. Who has tested most on Sep 15?
 3. Total cases worldwide map
 
