@@ -1,5 +1,13 @@
 ## Tableau hands-on
 
+Data Source: https://ourworldindata.org/coronavirus
+
+Codebook: https://github.com/owid/covid-19-data/blob/master/public/data/owid-covid-codebook.csv
+
+Download: https://github.com/owid/covid-19-data/tree/master/public/data
+
+Project file: https://box.fu-berlin.de/s/CeFr46cMDpMBfdx
+
 1. Average COVID-19 cases vs. population density
 2. Who has tested most on Sep 15?
 3. Total cases worldwide map
