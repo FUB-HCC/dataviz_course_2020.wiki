@@ -8,7 +8,7 @@ In groups, focus on one of the sections:
 4. Hierarchies
 5. Networks
 
-From your section, choose one visualization. 
+From your section, choose one visualization from the examples in your section. 
 Prepare a slide explaining:
 * **What** data is shown? (Describe the structure of the data and what it represents)
 * **Why** is the user looking at it? (Describe the tasks the visualization supports)
