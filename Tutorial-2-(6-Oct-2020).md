@@ -6,7 +6,7 @@
 
 ## Homework for tomorrow afternoon
 ### Understanding the data
- Think about a question concerning the COVID-19 dataset 
+ Think about a question concerning the COVID-19 dataset: 
 * Try to answer the questions from the framework by Munzner (Why? Why? How?) 
 * Think about an appropriate combination of data to support the tasks
 * Implement charts in Tableau
