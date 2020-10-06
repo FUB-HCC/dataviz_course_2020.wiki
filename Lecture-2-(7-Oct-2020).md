@@ -1,6 +1,6 @@
 Watch the video by Prof. Enrico Bertini from NYU about "Quality of visual encoding: Expressiveness Principle": https://www.coursera.org/lecture/information-visualization-fundamentals/quality-of-visual-encoding-expressiveness-principle-KUMFG
 
-1a. In the line chart "Cuisine Description" example, why is the effectiveness principle violated and what is the problem with that?
+1a. In the line chart example, why is the effectiveness principle violated and what is the problem with that?
 <br>1b. Think about what you could do to fix the chart and why?
 
 2a. In the heatmap example, why is the expressiveness principle violated and what is the problem with that?
