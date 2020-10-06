@@ -5,7 +5,7 @@
 3. Total cases worldwide map
 
 ## Homework for tomorrow afternoon
-### Understanding the data
+### Collect ideas for your project
  Think about a question concerning the COVID-19 dataset: 
 * Try to answer the questions from the framework by Munzner (Why? Why? How?) 
 * Think about an appropriate combination of data to support the tasks
