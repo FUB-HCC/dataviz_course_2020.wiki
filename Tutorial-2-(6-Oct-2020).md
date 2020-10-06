@@ -9,7 +9,10 @@
  Think about a question concerning the COVID-19 dataset: 
 * Try to answer the questions from the framework by Munzner (Why? Why? How?) 
 * Think about an appropriate combination of data to support the tasks
-* Implement charts in Tableau
+* Create chart(s) in Tableau
 * How can you abstract the data for the tasks you have in mind?
 * Pay attention to missing data (e.g. null values)
+
+
+This should be the start to develop your project.
 
