@@ -4,3 +4,12 @@
 2. Who has tested most on Sep 15?
 3. Total cases worldwide map
 
+## Homework for tomorrow afternoon
+### Understanding the data
+ Think about a question concerning the COVID-19 dataset 
+ Try to answer the questions from the framework by Munzner (Why? Why? How?) 
+ Think about an appropriate combination of data to support the tasks
+ Implement charts in Tableau
+ How can you abstract the data for the tasks you have in mind?
+ Pay attention to missing data (e.g. null values)
+
