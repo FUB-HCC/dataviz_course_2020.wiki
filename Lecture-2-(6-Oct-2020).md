@@ -12,4 +12,6 @@ From your section, choose one visualization.
 Prepare a slide explaining:
 * **What** data is shown? (Describe the structure of the data and what it represents)
 * **Why** is the user looking at it? (Describe the tasks the visualization supports)
-* **How** is the visualization done? (Describe what visual elements are used to represent )
+* **How** is the visualization done? (Describe what visual elements are used to represent the data)
+
+Choose one speaker per group. You will have 3 minutes to present your findings. 
