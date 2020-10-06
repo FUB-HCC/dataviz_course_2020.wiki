@@ -16,3 +16,18 @@
 
 This should be the start to develop your project.
 
+Some more datasets:
+
+https://cmu-delphi.github.io/delphi-epidata/api/README.html
+Symptom data for the US
+
+https://worldhealthorg.shinyapps.io/covid/
+WHO data
+
+https://www.ecdc.europa.eu/en/publications-data/sources-worldwide-data-covid-19
+ECDC worldwide
+
+https://www.ecdc.europa.eu/en/publications-data/sources-eueea-and-uk-regional-data-covid-19
+EU/UK
+
+
