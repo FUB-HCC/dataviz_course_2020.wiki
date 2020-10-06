@@ -18,7 +18,16 @@ Project file: https://box.fu-berlin.de/s/CeFr46cMDpMBfdx
 * Limit to biggest countries: Population -> filter AVG > 5000000
 
 2. Who has tested most on Sep 15?
+* "New tests per thousand" -> Change data type -> Number (decimal) -> Convert to Measure
+* "New tests per thousand" -> Row
+* "Date" -> Filters -> Range of Dates -> 15.09.20 to 15.09.20
+* "Location" -> Columns
+* "Show me": choose treemaps
+
 3. Total cases worldwide map
+* Right click on "Location" -> Geographic Role -> Country/Region
+* "Population" -> Columns
+* "New cases per Million" -> Marks/Color
 
 ## Homework for tomorrow afternoon
 ### Collect ideas for your project
