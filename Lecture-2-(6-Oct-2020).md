@@ -15,3 +15,4 @@ Prepare a slide explaining:
 * **How** is the visualization done? (Describe what visual elements are used to represent the data)
 
 Choose one speaker per group. You will have 3 minutes to present your findings. 
+
