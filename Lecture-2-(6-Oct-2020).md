@@ -1,12 +1,15 @@
 A Tour Through the Visualization Zoo
 
 Read the article: https://homes.cs.washington.edu/~jheer/files/zoo/
-
-In groups, prepare a slide explaining one of the following types of visualization:
+In groups, focus on one of the sections:
 1. Time-Series Data
 2. Statistical Distributions
 3. Maps
 4. Hierarchies
 5. Networks
 
-What visual encoding is used?
+From your section, choose one visualization. 
+Prepare a slide explaining:
+* **What** data is shown? (Describe the structure of the data and what it represents)
+* **Why** is the user looking at it? (Describe the tasks the visualization supports)
+* **How** is the visualization done? (Describe what visual elements are used to represent )
