@@ -1,4 +1,4 @@
-## Video: The effectiveness principle
+## Video: The expressiveness principle
 Watch the video by Prof. Enrico Bertini from NYU about "Quality of visual encoding: Expressiveness Principle": https://www.coursera.org/lecture/information-visualization-fundamentals/quality-of-visual-encoding-expressiveness-principle-KUMFG
 
 1a. In the line chart example, why is the effectiveness principle violated and what is the problem with that?
