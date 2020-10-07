@@ -1,5 +1,8 @@
 ## Pitching ideas, forming groups
 ### COVID-19 visualization examples
+
+https://www.ft.com/content/a2901ce8-5eb7-4633-b89c-cbdf5b386938
+
 https://twitter.com/carlbaker/status/1308352121939668992
 
 https://graphics.reuters.com/HEALTH-CORONAVIRUS/USA-TRENDS/dgkvlgkrkpb/index.html
