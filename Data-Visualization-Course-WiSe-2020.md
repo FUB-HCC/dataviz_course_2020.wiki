@@ -1,7 +1,7 @@
 ## Schedule
 soon to come
 
-## Material, links, questions
+## Course material
 
 * [Lecture 1, 5 Oct 2020](Lecture-1-(5-Oct-2020))
 * [Lecture 2, 6 Oct 2020](Lecture-2-(6-Oct-2020))
