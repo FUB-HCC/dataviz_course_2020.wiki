@@ -4,4 +4,6 @@ Please start the Juypter notebook: https://github.com/FUB-HCC/dataviz_course_202
 
 Video: https://box.fu-berlin.de/s/N38T5XGeQHZi97y
 
+Pandas documentation: https://pandas.pydata.org/docs/
+
 Altair home: https://altair-viz.github.io/
