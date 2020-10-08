@@ -21,6 +21,7 @@
 * [Lecture 2, 6 Oct 2020](Lecture-2-(6-Oct-2020))
 * [Lecture 3, 7 Oct 2020](Lecture-3-(7-Oct-2020))
 * [Lecture 4, 8 Oct 2020](Lecture-4-(8-Oct-2020))
+* [Lecture 5, 9 Oct 2020](Lecture-5-(9-Oct-2020)) Guest lecture by Sebastian Meier https://www.sebastianmeier.eu/
 <br/><br/>
 * [Tutorial 1, 5 Oct 2020](Tutorial-1-(5-Oct-2020))
 * [Tutorial 2, 6 Oct 2020](Tutorial-2-(6-Oct-2020))
