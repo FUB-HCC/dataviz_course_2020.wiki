@@ -3,8 +3,9 @@
 https://medium.com/analytics-vidhya/5-tips-to-stop-doing-bar-charts-wrong-3aac8e3bfcd6
 
 Read the blog post and explain one of the following recommendations:
-1. Be careful how you color your charts
-2. Stop rotating your axis labels
-3. Don’t use negative values on a horizontal bar chart
-4. Never, ever have two-way horizontal bar charts
-5. Truncation is distortion
+1. Be careful how you color your charts<br>
+Color choice: https://colorbrewer2.org
+2. Stop rotating your axis labels<br>
+3. Don’t use negative values on a horizontal bar chart<br>
+4. Never, ever have two-way horizontal bar charts<br>
+5. Truncation is distortion<br>
