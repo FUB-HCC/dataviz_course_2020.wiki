@@ -7,3 +7,5 @@ Video: https://box.fu-berlin.de/s/N38T5XGeQHZi97y
 Pandas documentation: https://pandas.pydata.org/docs/
 
 Altair home: https://altair-viz.github.io/
+
+Preview: Maps in Altair https://vegawidget.github.io/altair/articles/example-gallery-07-maps.html
