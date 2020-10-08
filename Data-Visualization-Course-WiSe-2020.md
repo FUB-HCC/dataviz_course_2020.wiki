@@ -25,6 +25,7 @@
 * [Tutorial 1, 5 Oct 2020](Tutorial-1-(5-Oct-2020))
 * [Tutorial 2, 6 Oct 2020](Tutorial-2-(6-Oct-2020))
 * [Tutorial 3, 7 Oct 2020](Tutorial-3-(7-Oct-2020))
+* [Tutorial 4, 8 Oct 2020](Tutorial-4-(8-Oct-2020))
 
 
 
