@@ -3,3 +3,5 @@
 Please start the Juypter notebook: https://github.com/FUB-HCC/dataviz_course_2020/blob/master/tutorial1/tutorial1_empty.ipynb
 
 Video: https://box.fu-berlin.de/s/N38T5XGeQHZi97y
+
+Altair home: https://altair-viz.github.io/
