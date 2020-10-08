@@ -6,11 +6,13 @@
 |7.10.|	Visual Encoding |[Lecture 3, 7 Oct 2020](Lecture-3-(7-Oct-2020)) | Classroom meeting: groups & ideas |[Tutorial 3, 7 Oct 2020](Tutorial-3-(7-Oct-2020)) |
 |8.10.|	Tabular Data | [Lecture 4, 8 Oct 2020](Lecture-4-(8-Oct-2020))| Jupyter notebook, pandas, Altair basics | [Tutorial 4, 8 Oct 2020](Tutorial-4-(8-Oct-2020))|
 |9.10.|	Guest lecture by Sebastian Meier https://www.sebastianmeier.eu/ |[Lecture 5, 9 Oct 2020](Lecture-5-(9-Oct-2020))  | Data Wrangling | |
+||||||
 |12.10.|	Networks & Trees | | | |
 |13.10.|	Spatial Data | | | |
 |14.10.|	Temporal Data | | | |
 |15.10.|	Rules of Thumb | | | |
 |16.10.|	Guest lecture: Till Nagel | | | |
+||||||
 |19.10.|	Interactivity | | | |
 |20.10.|	Multidimensional Vis / Machine Learning Vis | | | |
 |21.10.|	Uncertainty Vis | | | |
