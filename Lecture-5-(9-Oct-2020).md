@@ -18,6 +18,8 @@ https://github.com/sebastian-meier/nmap.js
 
 https://www.ultrapop.de/
 
+https://julianstahnke.com/probing-projections/
+
 ## Ask the expert: Sebastian Meier https://www.sebastianmeier.eu/
 For this guest talk, every groups prepares:
 1. one slide with a short description of the idea
