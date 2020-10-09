@@ -12,6 +12,8 @@ https://colab.research.google.com/drive/1tqc5jBqMXPdP6j1FjmJXkXEToJw9mgRo?usp=sh
 
 https://zuwendungsdatenbank.lab.technologiestiftung-berlin.de/
 
+https://www.dropbox.com/s/jahhq682cww98l0/Screenshot%202020-10-09%20at%2011.11.23.png?dl=0
+
 ## Ask the expert: Sebastian Meier https://www.sebastianmeier.eu/
 For this guest talk, every groups prepares:
 1. one slide with a short description of the idea
