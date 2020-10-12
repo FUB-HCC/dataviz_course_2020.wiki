@@ -20,6 +20,6 @@ b) Adjacency Matrix https://www.coursera.org/lecture/information-visualization-a
 2. Have a look at the "Les Misérables" network in both representations:<br> 
 a) Node-Link Diagram https://observablehq.com/@d3/force-directed-graph<br>
 b) Adjacency Matrix https://bost.ocks.org/mike/miserables/<br>
-Advocate for your choice! For what purposes would you recommend your representation?
+In this example, for what purposes would you recommend your representation?
 
 
