@@ -1,4 +1,4 @@
-## Networks
+## Hands On: Networks
 
 NetworkX library: https://networkx.github.io/
 
