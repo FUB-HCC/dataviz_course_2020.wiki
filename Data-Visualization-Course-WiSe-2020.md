@@ -5,7 +5,7 @@
 |6.10.|	Visualizing Data |[Lecture 2, 6 Oct 2020](Lecture-2-(6-Oct-2020)) | Tableau basics II |[Tutorial 2, 6 Oct 2020](Tutorial-2-(6-Oct-2020)) |
 |7.10.|	Visual Encoding |[Lecture 3, 7 Oct 2020](Lecture-3-(7-Oct-2020)) | Classroom meeting: groups & ideas |[Tutorial 3, 7 Oct 2020](Tutorial-3-(7-Oct-2020)) |
 |8.10.|	Tabular Data | [Lecture 4, 8 Oct 2020](Lecture-4-(8-Oct-2020))| Jupyter notebook, pandas, Altair basics | [Tutorial 4, 8 Oct 2020](Tutorial-4-(8-Oct-2020))|
-|9.10.|	Guest lecture by Sebastian Meier https://www.sebastianmeier.eu/ |[Lecture 5, 9 Oct 2020](Lecture-5-(9-Oct-2020))  | Data Wrangling | |
+|9.10.|	Guest lecture by Sebastian Meier https://www.sebastianmeier.eu/ |[Lecture 5, 9 Oct 2020](Lecture-5-(9-Oct-2020))  | Data Wrangling | [Tutorial 5, 9 Oct 2020](Tutorial-5-(9-Oct-2020))|
 ||||||
 |12.10.|	Networks & Trees | [Lecture 6, 12 Oct 2020](Lecture-6-(12-Oct-2020))| Networks| [Tutorial 6, 12 Oct 2020](Tutorial-6-(12-Oct-2020))|
 |13.10.|	Spatial Data | | | |
