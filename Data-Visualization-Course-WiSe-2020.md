@@ -8,7 +8,7 @@
 |9.10.|	Guest lecture by Sebastian Meier https://www.sebastianmeier.eu/ |[Lecture 5, 9 Oct 2020](Lecture-5-(9-Oct-2020))  | Data Wrangling | [Tutorial 5, 9 Oct 2020](Tutorial-5-(9-Oct-2020))|
 ||||||
 |12.10.|	Networks & Trees | [Lecture 6, 12 Oct 2020](Lecture-6-(12-Oct-2020))| Networks: networkx, Altair| [Tutorial 6, 12 Oct 2020](Tutorial-6-(12-Oct-2020))|
-|13.10.|	Spatial Data | | | |
+|13.10.|	Spatial Data | |  Maps| |
 |14.10.|	Temporal Data | | | |
 |15.10.|	Rules of Thumb | | | |
 |16.10.|	Guest lecture: Till Nagel | | | |
