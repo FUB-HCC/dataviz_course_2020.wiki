@@ -1,4 +1,4 @@
-## Hands on: Networks
-NetworkX library: https://networkx.github.io/
+## Advanced Data Wrangling
 
-Video: 
+Video: https://box.fu-berlin.de/s/zgHXFngqeJrPtwZ<br>
+Video 2: https://box.fu-berlin.de/s/nTmwcyQJRs8DmyT
