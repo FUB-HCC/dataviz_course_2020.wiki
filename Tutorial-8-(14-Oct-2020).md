@@ -1,6 +1,6 @@
 ## Classroom meeting: discussing your projects
 ### Schedule
-**Per group: 5 mins short presentation + 10 minutes discussion**
+**Per group: 5 minutes short presentation + 10 minutes discussion**
 
 Group 1: The impact of COVID-19 on stock markets of Europe, the US and China<br>
 Group 2:  Economic Impact of COVID-19<br>
