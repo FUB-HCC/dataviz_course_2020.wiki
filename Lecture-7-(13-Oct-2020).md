@@ -1,6 +1,9 @@
 ## Spatial Data
 
-### Interactive part: Animated Cartogram
+### Links from lecture
+
+
+### Interactive part: Animated Cartogram of COVID-19 cases
 
 1. Watch the animated cartogram "Map animation: Covid-19’s spread across the world" on the WorldMapper page: https://worldmapper.org/map-animation-covid19/ 
 <br>a) List three observations you can make regarding the change of COVID-19 cases over time.
