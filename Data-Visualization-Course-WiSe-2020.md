@@ -9,7 +9,7 @@
 ||||||
 |12.10.|	Networks & Trees | [Lecture 6, 12 Oct 2020](Lecture-6-(12-Oct-2020))| Networks: networkx, Altair| [Tutorial 6, 12 Oct 2020](Tutorial-6-(12-Oct-2020))|
 |13.10.|	Spatial Data |[Lecture 7, 13 Oct 2020](Lecture-7-(13-Oct-2020)) |  Maps| [Tutorial 7, 13 Oct 2020](Tutorial-7-(13-Oct-2020))|
-|14.10.|	Temporal Data | | | |
+|14.10.|	Temporal Data | |Classroom meeting: discuss concepts | [Tutorial 8, 14 Oct 2020](Tutorial-8-(14-Oct-2020))|
 |15.10.|	Rules of Thumb | | | |
 |16.10.|	Guest lecture: Till Nagel | | | |
 ||||||
