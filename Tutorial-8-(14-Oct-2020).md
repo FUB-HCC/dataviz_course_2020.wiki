@@ -1,7 +1,7 @@
 ## Classroom meeting: discussing your projects
 **We will meet at 1 pm in Hörsaal 001, Arnimstraße 3-5 https://goo.gl/maps/MwmyiRJndydLLKpR8**
 ### Schedule
-**Per group: 5 minutes short presentation + 10 minutes discussion**
+**Per group: 3-5 minutes short presentation + 10 minutes discussion**
 
 Group 1: The impact of COVID-19 on stock markets of Europe, the US and China<br>
 Group 2:  Economic Impact of COVID-19<br>
