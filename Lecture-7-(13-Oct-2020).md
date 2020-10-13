@@ -2,6 +2,14 @@
 
 ### Links from lecture
 
+https://thetruesize.com/
+
+http://maps.stamen.com
+
+https://colorbrewer2.org/
+
+https://worldmapper.org/
+
 
 ### Interactive part: Animated Cartogram of COVID-19 cases
 
