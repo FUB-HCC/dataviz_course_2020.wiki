@@ -1,5 +1,9 @@
 ## Temporal data
 
+### Links from the lecture
+
+https://www.gapminder.org/tools/
+
 ### Interactive part: Animation vs. small multiples
 
 Read the blog post: http://www.randalolson.com/2015/08/23/small-multiples-vs-animated-gifs-for-showing-changes-in-fertility-rates-over-time/
