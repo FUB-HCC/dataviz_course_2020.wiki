@@ -1,4 +1,6 @@
-## Blog post: "5 Simple Tips to Stop Making Commonly Bad Bar Charts" by Andre Ye
+## Tabular data
+
+### Interactive part: Blog post "5 Simple Tips to Stop Making Commonly Bad Bar Charts" by Andre Ye
 
 https://medium.com/analytics-vidhya/5-tips-to-stop-doing-bar-charts-wrong-3aac8e3bfcd6
 
