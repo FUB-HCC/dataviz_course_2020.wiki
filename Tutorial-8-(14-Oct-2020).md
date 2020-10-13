@@ -1,7 +1,7 @@
 ## Classroom meeting: discussing your projects
 **We will meet at 1 pm in Hörsaal 001, Arnimstraße 3-5 https://goo.gl/maps/MwmyiRJndydLLKpR8**
 
-**Important: sign this document describing the exam https://box.fu-berlin.de/s/kdz9BLMiwdo2WW4**
+**Important: sign this document describing the form of examination https://box.fu-berlin.de/s/kdz9BLMiwdo2WW4**
 
 ### Schedule
 **Per group: 3-5 minutes short presentation + 10 minutes discussion**
