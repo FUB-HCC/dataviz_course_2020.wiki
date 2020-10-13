@@ -1,2 +1,11 @@
 ## Spatial Data
 
+### Interactive part: Animated Cartogram
+
+1. Watch the animated cartogram "Map animation: Covid-19’s spread across the world" on the WorldMapper page: https://worldmapper.org/map-animation-covid19/ 
+List three observations you can make regarding the change of COVID-19 cases over time.
+
+2. In a blog post, Gregor Aisch explains why they did not use a cartogram for the Brexit vote for the online map in the New York Times.
+https://vis4.net/blog/2016/06/to-cartogram-or-not-to-cartogram-the-brexit/
+Go through his points of criticism concerning cartograms. Which ones do you think apply to the world mapper example from 1.?
+
