@@ -11,7 +11,7 @@
 |13.10.|	Spatial Data |[Lecture 7, 13 Oct 2020](Lecture-7-(13-Oct-2020)) |  Maps| [Tutorial 7, 13 Oct 2020](Tutorial-7-(13-Oct-2020))|
 |14.10.|	Temporal Data | |Classroom meeting: discuss concepts | [Tutorial 8, 14 Oct 2020](Tutorial-8-(14-Oct-2020))|
 |15.10.|	Rules of Thumb | | | |
-|16.10.|	Guest lecture: Till Nagel | | | |
+|16.10.|	Guest lecture: Till Nagel http://tillnagel.com| | | |
 ||||||
 |19.10.|	Interactivity | | | |
 |20.10.|	Multidimensional Vis / Machine Learning Vis | | | |
