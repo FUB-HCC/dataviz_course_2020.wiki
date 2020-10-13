@@ -1,4 +1,5 @@
-## Links
+## Introduction
+### Links
 
 Official course website: https://www.mi.fu-berlin.de/en/inf/groups/hcc/teaching/winter_term_2020_21/course_data_visualization.html
 
