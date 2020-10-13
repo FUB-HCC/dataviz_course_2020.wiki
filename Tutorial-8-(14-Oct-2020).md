@@ -1,4 +1,5 @@
 ## Classroom meeting: discussing your projects
+**We will meet at 1 pm in Hörsaal 001, Arnimstraße 3-5 https://goo.gl/maps/MwmyiRJndydLLKpR8**
 ### Schedule
 **Per group: 5 minutes short presentation + 10 minutes discussion**
 
