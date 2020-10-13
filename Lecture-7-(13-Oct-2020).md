@@ -2,6 +2,9 @@
 
 ### Links from lecture
 
+Checkout this projection tool by Berhnard Jenny:
+http://www.cartography.oregonstate.edu/demos/AdaptiveCompositeMapProjections/
+
 https://thetruesize.com/
 
 http://maps.stamen.com
