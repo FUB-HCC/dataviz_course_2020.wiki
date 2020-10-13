@@ -1,6 +1,6 @@
 ## Hands on: Maps
 
-Video: 
+Video: https://box.fu-berlin.de/s/g88AEeLTJkpd6J8
 
 ### More sources
 Similar maps tutorial in Altair:
