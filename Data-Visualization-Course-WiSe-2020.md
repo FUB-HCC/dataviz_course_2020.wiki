@@ -1,4 +1,3 @@
-## Data-Visualization-Course-WiSe-2020
 
 ## Schedule
 |  Date |  Lecture topic | Lecture page  | Tutorial topic | Tutorial page |
