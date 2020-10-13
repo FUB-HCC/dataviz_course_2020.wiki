@@ -1,0 +1,13 @@
+## Classroom meeting: discussing your projects
+### Schedule
+**Per group: 5 mins short presentation + 10 minutes discussion**
+
+Group 1: The impact of COVID-19 on stock markets of Europe, the US and China<br>
+Group 2:  Economic Impact of COVID-19<br>
+Group 3: COVID-19 Prediction visualization<br>
+
+-break-
+
+Group 4: Influence of COVID-19 on flights and shippings, also further consequences<br>
+Group 5: Impact of lockdown restrictions on mobility behaviour and COVID cases<br>
+Group 6: Sentiment analysis from twitter data during COVID pandemic
