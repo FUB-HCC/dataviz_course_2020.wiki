@@ -6,13 +6,13 @@
 
 Read the blog post from Nathan Yau: https://flowingdata.com/2018/01/08/visualizing-the-uncertainty-in-data/
 
-In six groups, focus on one of the following sections: 
+In five groups, focus on one of the following sections: 
 1. Ranges
 2. Distributions
 3. Multiple Outcomes
 4. Simulations
 5. Obscurity
-6. Words
+(Words)
 
 As group work, create one slide summarizing the uncertainty visualization technique suggested in the section.
 
