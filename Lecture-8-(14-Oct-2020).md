@@ -1,8 +1,13 @@
 ## Temporal data
 
 ### Links from the lecture
+http://truth-and-beauty.net/projects/remixing-rosling/
 
 https://www.gapminder.org/tools/
+
+http://truth-and-beauty.net/projects/peakspotting
+
+http://browser.timeviz.net
 
 ### Interactive part: Animation vs. small multiples
 
