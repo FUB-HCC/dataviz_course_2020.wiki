@@ -5,6 +5,7 @@
 ## Hands on: Visualizing the Uncertainty in Data
 
 Read the blog post from Nathan Yau: https://flowingdata.com/2018/01/08/visualizing-the-uncertainty-in-data/
+
 In six groups, focus on one of the following sections: 
 1. Ranges
 2. Distributions
