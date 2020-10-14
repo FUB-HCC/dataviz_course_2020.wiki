@@ -11,7 +11,7 @@ In five groups, focus on one of the following sections:
 2. Distributions
 3. Multiple Outcomes
 4. Simulations
-5. Obscurity
+5. Obscurity<br>
 (Words)
 
 As group work, create one slide summarizing the uncertainty visualization technique suggested in the section.
