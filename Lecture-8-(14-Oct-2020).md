@@ -17,6 +17,6 @@ Read the blog post: http://www.randalolson.com/2015/08/23/small-multiples-vs-ani
 2. For what purpose did he create the small multiples version of the same chart?
 3. Why does he create a second version of the small multiples chart?
 4. He summarizes the insight from the chart in two major trends - do you see more?
-5. Why does the author come up with
+5. Why does the author come up with the line chart versions?
 6. What solution would you choose for what purpose? (animation, small multiples, summative line charts)
 
