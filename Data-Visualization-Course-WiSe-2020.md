@@ -1,4 +1,3 @@
-
 ## Schedule
 |  Date |  Lecture topic | Lecture page  | Tutorial topic | Tutorial page |
 |---|---|---|---|---|
@@ -19,3 +18,17 @@
 |21.10.|	Uncertainty Vis | | | |
 |22.10.|	Evaluation  | | | |
 |23.10.|	project presentations | | | |
+
+## Exam
+## Part I: Interactive prototype
+Design and implement an interactive visualization using the Altair library based on the COVID-19 data provided in the course as well as (optional) additional datasource(s). 
+Deploy the visualization so that it is publicly available on the web.
+
+Note: 
+* Assignments should consist of your original work. Everything else (libraries, external data, image material etc.) must be cited. Severe violation of this policy will lead to 0 points for the assignment.
+* For a successful assignment, it is more important to come up with an appropriate idea, choice and preparation of data, and documentation of the design choices rather than a perfect implementation of the visualization. 
+
+### Live demo 
+* We will have live demonstrations of the projects which can be in English or in German language. 
+* This includes the demonstration of the prototype and the design decisions. 
+* Please divide up the presentation to make sure that both group members actively take part.
