@@ -13,8 +13,11 @@ https://www.theatlantic.com/ideas/archive/2019/09/trumps-pointless-lie-hurricane
 Visualizing Uncertainty - A Short Introduction: 
 http://www.seaplusplus.co.uk/wp-content/uploads/VUI_221219.pdf
 
+GIS&T Representing Uncertainty: https://gistbok.ucgis.org/bok-topics/representing-uncertainty
 
+NYTimes: How Not to be Misled by the Job Report: https://www.nytimes.com/2014/05/02/upshot/how-not-to-be-misled-by-the-jobs-report.html
 
+The Visual Uncertainty Experience (Video): https://www.youtube.com/watch?v=pTVAn4oLvbc&feature=youtu.be&t=1080
 
 
 
