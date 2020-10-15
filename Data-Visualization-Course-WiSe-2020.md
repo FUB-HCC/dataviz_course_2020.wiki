@@ -14,8 +14,8 @@
 |16.10.|	Guest lecture: Till Nagel http://tillnagel.com| | Rules of Thumb| |
 ||||||
 |19.10.|	Interactivity | | | |
-|20.10.|	Multidimensional Vis / Machine Learning Vis | | | |
-|21.10.|	 | | | |
+|20.10.|	Multidimensional Visualization | | | |
+|21.10.|	Machine Learning Visualization | | | |
 |22.10.|	Evaluation  | | | |
 |23.10.|	project presentations | | | |
 
