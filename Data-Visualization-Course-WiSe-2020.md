@@ -14,7 +14,7 @@
 |13.10.|	Spatial Data |[Lecture 7, 13 Oct 2020](Lecture-7-(13-Oct-2020)) |  Maps| [Tutorial 7, 13 Oct 2020](Tutorial-7-(13-Oct-2020))|
 |14.10.|	Temporal Data | [Lecture 8, 14 Oct 2020](Lecture-8-(14-Oct-2020))|Classroom meeting: discuss concepts | [Tutorial 8, 14 Oct 2020](Tutorial-8-(14-Oct-2020))|
 |15.10.|	Uncertainty Visualization |[Lecture 9, 15 Oct 2020](Lecture-9-(15-Oct-2020)) |Temporal analysis | [Tutorial 9, 15 Oct 2020](Tutorial-9-(15-Oct-2020))|
-|16.10.|	Guest lecture by Till Nagel http://tillnagel.com| | Projects Q&A | |
+|16.10.|	Guest lecture by Till Nagel http://tillnagel.com| [Lecture 10, 16 Oct 2020](Lecture-10-(16-Oct-2020)) | Projects Q&A | |
 ||||||
 |19.10.|	Interactivity | | | |
 |20.10.|	Multidimensional Visualization | | | |
