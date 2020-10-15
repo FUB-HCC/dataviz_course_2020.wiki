@@ -1,6 +1,22 @@
 # Uncertainty Visualization
 
 ## Links from lecture
+National Hurricane Center Maps
+https://www.nhc.noaa.gov/
+
+Predicting the climatic future is riddled with uncertainty: 
+https://www.economist.com/science-and-technology/2019/09/21/predicting-the-climatic-future-is-riddled-with-uncertainty
+
+Trump’s Most Pointless Lie: 
+https://www.theatlantic.com/ideas/archive/2019/09/trumps-pointless-lie-hurricane-dorian-and-alabama/597469/
+
+Visualizing Uncertainty - A Short Introduction: 
+http://www.seaplusplus.co.uk/wp-content/uploads/VUI_221219.pdf
+
+
+
+
+
 
 ## Interactive part: Visualizing the Uncertainty in Data
 
