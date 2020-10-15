@@ -1,3 +1,6 @@
+## Exam
+[Exam information](Exam-information)
+
 ## Schedule
 |  Date |  Lecture topic | Lecture page  | Tutorial topic | Tutorial page |
 |---|---|---|---|---|
