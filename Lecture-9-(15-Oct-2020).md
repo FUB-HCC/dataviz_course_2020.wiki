@@ -19,3 +19,5 @@ As group work, create one slide summarizing the uncertainty visualization techni
 * Explain the example visualization. What type of uncertainty does it show? 
 * Do you find the representation of uncertainty useful in this case?
 * Find an example related to our COVID-19 data to which the uncertainty visualization technique could be applied.
+
+*Results: https://miro.com/app/board/o9J_krWMlT0=/*
