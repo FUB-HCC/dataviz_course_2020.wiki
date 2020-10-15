@@ -4,7 +4,7 @@
 
 ## Part I: Interactive prototype
 Design and implement an interactive visualization using the Altair library based on the COVID-19 data provided in the course as well as (optional) additional datasource(s). 
-Deploy the visualization so that it is publicly available on the web.
+Deploy the visualization so that it is publicly available on the web (e.g. use github Pages).
 
 **Live demo**
 * We will have live demonstrations of the projects which can be in English or in German language. 
