@@ -1,5 +1,7 @@
 ## Hands on: Maps
 
+Jupyter notebook: https://github.com/FUB-HCC/dataviz_course_2020/tree/master/tutorial4
+
 Video: https://box.fu-berlin.de/s/g88AEeLTJkpd6J8
 
 ### More sources
