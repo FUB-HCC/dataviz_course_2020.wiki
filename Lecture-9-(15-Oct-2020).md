@@ -15,7 +15,7 @@ In five groups, focus on one of the following sections:
 
 As group work, create one slide summarizing the uncertainty visualization technique suggested in the section.
 
-* What is the purpose of the representation of uncertainty in each case?
-* What type of uncertainty does the example visualization show? 
+* What is the purpose of the representation of uncertainty in general?
+* Explain the example visualization. What type of uncertainty does it show? 
 * Do you find the representation of uncertainty useful in this case?
 * Find an example related to our COVID-19 data to which the uncertainty visualization technique could be applied.
