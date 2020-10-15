@@ -2,7 +2,7 @@
 
 ## Links from lecture
 
-## Hands on: Visualizing the Uncertainty in Data
+## Interactive part: Visualizing the Uncertainty in Data
 
 Read the blog post by Nathan Yau: https://flowingdata.com/2018/01/08/visualizing-the-uncertainty-in-data/
 
