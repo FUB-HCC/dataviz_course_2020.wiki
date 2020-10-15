@@ -1,1 +1,1 @@
-Welcome to the dataviz_course_2020 wiki!
+Welcome to the [Data Visualization course WiSe 2020](Data-Visualization-Course-WiSe-2020)!
