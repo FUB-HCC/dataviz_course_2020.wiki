@@ -1,6 +1,9 @@
 ## Guest talk: Till Nagel http://tillnagel.com
 
 ### Links from the guest talk
+https://infovis-mannheim.de/covis20/
+https://uclab.fh-potsdam.de/cf/
+https://infovis-mannheim.de/viavelox/
 
 ### Ask the expert: Till Nagel
 For this guest talk, every groups prepares:
