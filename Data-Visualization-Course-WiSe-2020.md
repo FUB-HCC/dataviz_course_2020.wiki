@@ -17,7 +17,7 @@
 |16.10.|	Guest lecture by Till Nagel http://tillnagel.com| [Lecture 10, 16 Oct 2020](Lecture-10-(16-Oct-2020)) | Projects Q&A | [Tutorial 10, 16 Oct 2020](Tutorial-10-(16-Oct-2020)) |
 ||||||
 |19.10.|	Interactivity | | | |
-|20.10.|	Multidimensional Visualization | | | |
-|21.10.|	Machine Learning Visualization | | | |
-|22.10.|	Evaluation  | | | |
-|23.10.|	project presentations | | | |
+|20.10.|	 Multiple Views | | | |
+|21.10.|	Design Validation | | | |
+|22.10.|	Multidimensional Visualization  | | | |
+|23.10.|	Project presentations | | | |
