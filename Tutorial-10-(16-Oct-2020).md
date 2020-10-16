@@ -1,3 +1,6 @@
+### Data resources
+Covid-19: Open-Data Resources for Monitoring, Modeling, and Forecasting the Epidemic  https://www.mdpi.com/2079-9292/9/5/827/htm
+
 ### Design process
 
 **1. Target group and tasks**<br>
