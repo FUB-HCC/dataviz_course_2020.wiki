@@ -7,6 +7,8 @@ https://uclab.fh-potsdam.de/cf/
 
 https://infovis-mannheim.de/viavelox/
 
+https://infovis-mannheim.de/gdvss20/projects/corona_flugverkehr/
+
 ### Ask the expert: Till Nagel
 For this guest talk, every groups prepares:
 1. one slide with a short description of the idea
