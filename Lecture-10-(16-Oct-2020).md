@@ -2,7 +2,9 @@
 
 ### Links from the guest talk
 https://infovis-mannheim.de/covis20/
+
 https://uclab.fh-potsdam.de/cf/
+
 https://infovis-mannheim.de/viavelox/
 
 ### Ask the expert: Till Nagel
