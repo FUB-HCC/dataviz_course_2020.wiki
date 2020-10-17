@@ -13,3 +13,5 @@ Separated into groups, we will have a closer look at the following forms of navi
 As group work, do the following:
 1. For each form of navigation, summarize how this form of navigation works
 2. Find an example for this form of navigation and explain its workings. 
+
+Create a slide you can share with the other groups.
