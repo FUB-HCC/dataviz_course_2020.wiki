@@ -16,7 +16,7 @@
 |15.10.|	Uncertainty Visualization |[Lecture 9, 15 Oct 2020](Lecture-9-(15-Oct-2020)) |Temporal analysis | [Tutorial 9, 15 Oct 2020](Tutorial-9-(15-Oct-2020))|
 |16.10.|	Guest lecture by Till Nagel http://tillnagel.com| [Lecture 10, 16 Oct 2020](Lecture-10-(16-Oct-2020)) | Projects Q&A | [Tutorial 10, 16 Oct 2020](Tutorial-10-(16-Oct-2020)) |
 ||||||
-|19.10.|	Interaction | [Lecture 11, 19 Oct 2020](Lecture-11-(19-Oct-2020)) | Interaction in Altair | Tutorial 11, 19 Oct 2020](Tutorial-11-(19-Oct-2020))|
+|19.10.|	Interaction | [Lecture 11, 19 Oct 2020](Lecture-11-(19-Oct-2020)) | Interaction in Altair | [Tutorial 11, 19 Oct 2020](Tutorial-11-(19-Oct-2020))|
 |20.10.|	 Multiple Views | | | |
 |21.10.|	Design Validation | | | |
 |22.10.|	Multidimensional Visualization  | | | |
