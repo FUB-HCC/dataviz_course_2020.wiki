@@ -5,10 +5,10 @@ VIDEO Alex Kaufman: I hate Tom Cruise https://www.youtube.com/watch?v=QXLfT9sFcb
 
 ### Interactive part: Navigation
 The metaphor of navigation helps us to create means to change the viewpoint when using an interactive visualization.
-In group work, we will have a closer look at the following forms of navigation.
-Watch the following video: https://www.youtube.com/watch?v=3YjJQTPElbc
 
-1. Summarize what is shown in the video related to the forms of navigation:
+Watch the following video until minute 10:30: https://www.youtube.com/watch?v=3YjJQTPElbc
+
+1. From what is shown in the video, try to explain the following forms of navigation:
 * Geometric Zooming
 * Semantic Zooming
 * Focus + Context 
