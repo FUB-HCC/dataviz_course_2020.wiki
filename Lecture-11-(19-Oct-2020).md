@@ -13,4 +13,4 @@ Watch the following video: https://www.youtube.com/watch?v=3YjJQTPElbc
 * Semantic Zooming
 * Focus + Context 
 
-2. Find an example for each form of navigation on the web and explain its workings. 
+2. Find another data visualization example for each form of navigation on the web and explain its workings. 
