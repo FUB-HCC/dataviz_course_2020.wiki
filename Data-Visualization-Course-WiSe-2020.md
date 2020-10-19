@@ -18,6 +18,6 @@
 ||||||
 |19.10.|	Interaction | [Lecture 11, 19 Oct 2020](Lecture-11-(19-Oct-2020)) | Interaction in Altair | [Tutorial 11, 19 Oct 2020](Tutorial-11-(19-Oct-2020))|
 |20.10.|	 Multiple Views | | | |
-|21.10.|	Design Validation | | | |
+|21.10.|	Validation of Visualization Design | | | |
 |22.10.|	Multidimensional Visualization  | | | |
 |23.10.|	Project presentations | | | |
