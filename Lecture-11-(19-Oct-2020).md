@@ -4,6 +4,7 @@
 VIDEO Alex Kaufman: I hate Tom Cruise https://www.youtube.com/watch?v=QXLfT9sFcbc
 
 LineUp video: https://www.youtube.com/watch?v=iFqCBI4T8ks&feature=youtu.be
+
 LineUp example: https://lineup.js.org/app/#wur
 
 
