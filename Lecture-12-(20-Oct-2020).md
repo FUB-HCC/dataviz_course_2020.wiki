@@ -8,7 +8,7 @@ Subset, different attributes, granularity, transformation
 -->
 Examples for multiple views: https://www.coursera.org/lecture/information-visualization-advanced-techniques/examples-QGtmJ
 
-* Describe the four examples and explain how each of them uses multiple views?
+* Describe the four examples and explain how each of them uses multiple views:
 1. Visible Human Explorer <!--  -->
 2. Matrix Explorer
 3. Histograms
