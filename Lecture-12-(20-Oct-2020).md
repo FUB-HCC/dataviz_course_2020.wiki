@@ -6,10 +6,9 @@
 
 Video by Enrico Bertini: https://www.coursera.org/lecture/information-visualization-advanced-techniques/multiple-linked-views-8ZwGr
 
-* What are the two general types of how we use multiple views?
+* What are the two general reasoms why we use multiple views?
 <!-- Show different information simultaneously or use different representation of information.  
 Subset, different attributes, granularity, transformation
-
 -->
 Examples for multiple views: https://www.coursera.org/lecture/information-visualization-advanced-techniques/examples-QGtmJ
 
