@@ -7,9 +7,15 @@ Design and implement an interactive visualization using the Altair library based
 Deploy the visualization so that it is publicly available on the web (e.g. use github Pages).
 
 **Live demo**
-* We will have live demonstrations of the projects which can be in English or in German language. 
+* We will have live demonstrations of the projects in English. 
 * This includes the demonstration of the prototype and the design decisions. 
 * Please divide up the presentation to make sure that both group members actively take part.
+
+We will evaluate the following aspects:
+1. Question(s) addressed (clarity and quality)
+2. Data preparation (choice of external data source, data wrangling, handling of missing data)
+3. Design (visual encoding / interaction)
+4. Presentation (structure, clarity)
 
 ## Part II: Documentation
 tba
