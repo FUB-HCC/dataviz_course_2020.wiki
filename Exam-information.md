@@ -10,7 +10,7 @@ Deploy the visualization so that it is publicly available on the web (e.g. use g
 1. Working prototype on the web
 2. Presentation slides
 
-**Live demo**
+**Project presentation**
 * We will have live demonstrations of the projects in English. 
 * This includes the demonstration of the prototype and the design decisions. 
 * Please divide up the presentation to make sure that both group members actively take part.
