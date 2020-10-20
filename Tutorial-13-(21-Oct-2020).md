@@ -1,4 +1,4 @@
-## Presentation guidelines
+## Exam & presentation
 
 The general expectations and deliverables for the presentations can be found here: [Exam-information](https://github.com/FUB-HCC/dataviz_course_2020/wiki/Exam-information)
 
