@@ -1,3 +1,8 @@
+# Multiple Views
+
+## Links from lecture
+
+## Interactive part: Use of multiple views
 
 Video by Enrico Bertini: https://www.coursera.org/lecture/information-visualization-advanced-techniques/multiple-linked-views-8ZwGr
 
