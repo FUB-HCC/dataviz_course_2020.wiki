@@ -11,9 +11,11 @@ Deploy the visualization so that it is publicly available on the web (e.g. use g
 2. Presentation slides
 
 **Project presentation**
+Each group will give a presentation of about 10 minutes.
 * We will have live demonstrations of the projects in English. 
 * This includes the demonstration of the prototype and the design decisions. 
 * Please divide up the presentation to make sure that both group members actively take part.
+* After the presentations we will have 5 minutes for questions.
 
 **Grading**
 We will evaluate the following aspects:
