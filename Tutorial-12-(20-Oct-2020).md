@@ -2,4 +2,4 @@
 
 Slides: https://box.fu-berlin.de/s/6GqztaLbwy6cTE2
 
-Slides by Benjamin Bach: https://datavis2020.github.io/slides/DataVis2020_2-VisualizationDesign.pdf
+10 Guidelines by Benjamin Bach: https://datavis2020.github.io/slides/DataVis2020_2-VisualizationDesign.pdf
