@@ -4,6 +4,8 @@
 
 Buckets: NBA shot visualization https://buckets.peterbeshai.com/app/#/playerView/201935_2015
 
+Improvise exploratory visualization system https://www.cs.ou.edu/~weaver/improvise
+
 Dynamic layering: Airports http://mbostock.github.io/d3/talk/20111116/airports.html
 
 ## Interactive part: Use of multiple views
