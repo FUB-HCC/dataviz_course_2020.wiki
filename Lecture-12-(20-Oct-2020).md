@@ -12,7 +12,7 @@ Dynamic layering: Airports http://mbostock.github.io/d3/talk/20111116/airports.h
 
 Video by Enrico Bertini: Multiple Linked Views https://www.coursera.org/lecture/information-visualization-advanced-techniques/multiple-linked-views-8ZwGr
 
-* What are the two general reasoms why we use multiple views?
+* What are the two general reasons why we use multiple views?
 <!-- Show different information simultaneously or use different representation of information.  
 Subset, different attributes, granularity, transformation
 -->
