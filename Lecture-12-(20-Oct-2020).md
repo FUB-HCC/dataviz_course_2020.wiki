@@ -4,13 +4,13 @@
 
 ## Interactive part: Use of multiple views
 
-Video by Enrico Bertini: https://www.coursera.org/lecture/information-visualization-advanced-techniques/multiple-linked-views-8ZwGr
+Video by Enrico Bertini: Multiple Linked Views https://www.coursera.org/lecture/information-visualization-advanced-techniques/multiple-linked-views-8ZwGr
 
 * What are the two general reasoms why we use multiple views?
 <!-- Show different information simultaneously or use different representation of information.  
 Subset, different attributes, granularity, transformation
 -->
-Examples for multiple views: https://www.coursera.org/lecture/information-visualization-advanced-techniques/examples-QGtmJ
+Video by Enrico Bertini: Examples https://www.coursera.org/lecture/information-visualization-advanced-techniques/examples-QGtmJ
 
 * Describe the four examples and explain how each of them uses multiple views:
 1. Visible Human Explorer <!--  -->
