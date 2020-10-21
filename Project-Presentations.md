@@ -1,0 +1,18 @@
+## Project Presentations
+
+For more information, refer to [Exam Information](Exam-information).
+
+**Order of groups:**
+
+10:15&#09;Group 3: _COVID-19 Prediction visualization_
+
+10:30&#09;Group 6: _Sentiment analysis from twitter data during COVID pandemic_
+
+10:45&#09;Group 5: _Impact of lockdown restrictions on mobility behaviour and COVID cases_
+
+11:00&#09;Group 1: _The impact of COVID-19 on stock markets_
+
+11:15&#09;Group 2: _Economic Impact of COVID-19 _
+
+11:30&#09;Group 4: _Influence of COVID-19 on flights and shippings, also further consequences_
+
