@@ -1,6 +1,6 @@
 ## General note
 * Assignments should consist of your original work. Everything else (libraries, external data, image material etc.) must be cited. Severe violation of this policy will lead to 0 points for the assignment.
-* For a successful assignment, it is more important to come up with an appropriate idea, choice and preparation of data, and documentation of the design choices rather than a perfect implementation of the visualization.
+* For a successful assignment, it is more important to come up with an innovative idea, appropriate choice and preparation of data, and documentation of the design choices rather than a perfect implementation of the visualization.
 
 ## Part I: Interactive prototype (Friday, 23 Oct 2020, 13-15h)
 Design and implement an interactive visualization using the Altair library based on the COVID-19 data provided in the course as well as (optional) additional datasource(s). 
@@ -26,21 +26,22 @@ During the presentation we will evaluate the following aspects:
 
 After the presentation we will have a closer look at:
 1. Novelty (does a very similar solution exist?)
-2. Visualization and interaction design
-3. Linking of views
+2. Choice and preparation of data sources
+3. Visualization and interaction design
+4. Interface layout and linking of views
 
 (+) Additional points can be earned through:
+* Creative use of novel visualizations
 * Advanced interaction techniques
-* Novel visualization elements
 * Effective multi-view coordination
 * Thoughtful and elegant graphic design
 * Engaging exploration experience
 
 (-) Point reduction can result from:
-* Standard solutions very similar to existing ones
+* Solutions very similar to existing ones
 * Ineffective visual encodings
+* Lack of meaningful interaction techniques
 * Confusing interface design or unhelpful interactions
-* Lack of exploratory interaction techniques
 
 ## Part II: Documentation (6 Nov 2020, until 11:59 pm)
 tba
