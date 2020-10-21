@@ -19,5 +19,5 @@
 |19.10.|	Interaction | [Lecture 11, 19 Oct 2020](Lecture-11-(19-Oct-2020)) | Interaction in Altair | [Tutorial 11, 19 Oct 2020](Tutorial-11-(19-Oct-2020))|
 |20.10.|	 Multiple Views | [Lecture 12, 20 Oct 2020](Lecture-12-(20-Oct-2020))| Rules of Thumb | [Tutorial 12, 20 Oct 2020](Tutorial-12-(20-Oct-2020))|
 |21.10.|	Validating Visualization Design |[Lecture 13, 21 Oct 2020](Lecture-13-(21-Oct-2020)) | Exam & presentation | [Tutorial 13, 21 Oct 2020](Tutorial-13-(21-Oct-2020))|
-|22.10.|	Multidimensional Data  | | Documentation and Evaluation | |
-|23.10.|	Project presentations (1 pm to 3 pm) | | | |
+|22.10.|	Multidimensional Data  | [Lecture 14, 22 Oct 2020](Lecture-14-(22-Oct-2020))| Documentation and Evaluation | [Tutorial 14, 22 Oct 2020](Tutorial-14-(22-Oct-2020))|
+|23.10.|	- | -|Project presentations (1 pm to 3 pm)| [Project Presentations](Project-Presentations)|
