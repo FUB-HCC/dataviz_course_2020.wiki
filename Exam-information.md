@@ -29,14 +29,14 @@ After the presentation we will have a closer look at:
 2. Visualization and interaction design
 3. Linking of views
 
-Additional points can be earned through:
+(+) Additional points can be earned through:
 * Advanced interaction techniques
 * Novel visualization elements
 * Effective multi-view coordination
 * Thoughtful and elegant graphic design
 * Engaging exploration experience
 
-Point deductions can result from:
+(-) Point reduction can result from:
 * Standard solutions very similar to existing ones
 * Ineffective visual encodings
 * Confusing interface design or unhelpful interactions
