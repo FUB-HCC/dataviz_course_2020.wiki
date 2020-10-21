@@ -7,7 +7,7 @@ Design and implement an interactive visualization using the Altair library based
 Deploy the visualization so that it is publicly available on the web (e.g. use github Pages).
 
 **Deliverables**
-1. Working prototype on the web
+1. Link to working prototype on the web
 2. Presentation slides
 
 **Project presentation**<br>
