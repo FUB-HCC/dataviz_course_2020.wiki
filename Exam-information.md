@@ -3,7 +3,7 @@
 The exam consists of three parts:
 1. Interactive visualization prototype (50%)
 2. Documentation (30%)
-3. Evaluation
+3. Evaluation (20%)
 
 * Assignments should consist of your original work. Everything else (libraries, external data, image material etc.) must be cited. Severe violation of this policy will lead to 0 points for the assignment.
 * For a successful assignment, it is more important to come up with an innovative idea, appropriate choice and preparation of data, as well as convincing visualization design rather than the perfect implementation of the visualization.
