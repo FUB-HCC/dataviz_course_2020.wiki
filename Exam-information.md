@@ -63,7 +63,7 @@ c. Visual encoding / interaction design: Describe the visual encoding and why yo
 d. Algorithm design: How did you make sure that the computational complexity of your solution is appropriate? What is the bottleneck with respect to performance?
 
 ## Part III: Evaluation (6 Nov 2020, until 11:59 pm)
-Validate the design of the next group: Group n%6+1
+Validate the design of the next group: `Group No. (n%6+1)`
 
 Try out the online prototype.
 
