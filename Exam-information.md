@@ -65,6 +65,11 @@ d. Algorithm design: How did you make sure that the computational complexity of 
 ## Part III: Evaluation (6 Nov 2020, until 11:59 pm)
 Validate the design of the next group: Group n%6+1
 
-Try to address the threats mentioned in the Munzner nested model for the first three categories (domain, data/task, and visual encoding / interaction) and summarize the person’s answers. 
+Try out the online prototype.
+
+Address the threats mentioned in the Munzner nested model for the first three categories 
+1. domain
+2. data/task, and 
+3. visual encoding / interaction
 
 What possible improvements do you suggest as a result of the validation?
