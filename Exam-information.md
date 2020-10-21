@@ -8,7 +8,7 @@ The exam consists of three parts:
 * Assignments should consist of your original work. Everything else (libraries, external data, image material etc.) must be cited. Severe violation of this policy will lead to 0 points for the assignment.
 * For a successful assignment, it is more important to come up with an innovative idea, appropriate choice and preparation of data, as well as convincing visualization design rather than the perfect implementation of the visualization.
 
-## Part I: Interactive prototype (Friday, 23 Oct 2020, 13-15h)
+## Part I: Interactive prototype (Friday, 23 Oct 2020, 1pm to 3 pm)
 Design and implement an interactive visualization using the Altair library based on the COVID-19 data provided in the course as well as (optional) additional datasource(s). 
 Deploy the visualization so that it is publicly available on the web (e.g. use github Pages).
 
