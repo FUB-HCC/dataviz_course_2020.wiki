@@ -5,8 +5,8 @@ The general expectations and deliverables for the presentations can be found her
 The presentation will be 10 minutes. After the presentation, there will be 5 minutes for questions.
 
 A suitable structure can be:
-1. Idea / domain
-2. Related work 
-3. Data sources and preparation
-4. Visualization and interaction design
-5. Demo
+1. Idea / domain / target group
+2. Related work
+3. Data and tasks
+5. Visualization and interaction design
+6. Demo
