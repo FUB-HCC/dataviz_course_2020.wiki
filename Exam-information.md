@@ -28,7 +28,7 @@ During the presentation we will evaluate the following aspects:
 1. Question(s) addressed (clarity and quality)
 2. Data preparation (choice of external data source, data wrangling, handling of missing data)
 3. Design (visual encoding / interaction)
-4. Presentation (structure, clarity)
+4. Presentation (structure, clarity, timing)
 
 After the presentation we will have a closer look at:
 1. Novelty (does a very similar solution exist?)
