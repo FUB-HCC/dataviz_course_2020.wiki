@@ -63,10 +63,10 @@ c. Visual encoding / interaction design: Describe the visual encoding and why yo
 d. Algorithm design: How did you make sure that the computational complexity of your solution is appropriate? What is the bottleneck with respect to performance?
 
 ## Part III: Evaluation (6 Nov 2020, until 11:59 pm)
-Validate the design of the next group: `Group No. (n%6+1)`
+Validate the design of the "next" group: `Group No. (n%6+1)`
 
 Try out the online prototype. From the presentation video, get more information on the target group etc.
-Use the [Cognitive Walkthrough](https://www.usabilitybok.org/cognitive-walkthrough) method to walk you through the visualization from the perspective of a person from the target group using this visualization.
+Use the [Cognitive Walkthrough](https://www.usabilitybok.org/cognitive-walkthrough) method to walk yourself through the visualization from the perspective of a person from the target group using this visualization.
 
 1. Write a short story about how a person from the target group uses the visualization and what question he/she can answer with it. Does the person run into problems (e.g., reading the visualizations, using the interface etc.)?
 
