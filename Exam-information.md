@@ -50,7 +50,21 @@ After the presentation we will have a closer look at:
 * Confusing interface design or unhelpful interactions
 
 ## Part II: Documentation (6 Nov 2020, until 11:59 pm)
-tba
+Describe your design decisions as stated below within the README.md of your GitHub repository.
+
+Describe the purpose of the visualization and your design decisions using the “Four Nested Levels of Visualization Design” by Munzner:   
+   
+a. Domain problem characterization: Describe the domain situation, i.e., what is the group of target users, their domain of interest, their questions, and their data.
+   
+b. Data / task abstraction: Formulate the tasks in a domain-independent vocabulary. How did you prepare (aggregate, filter...) the data to support the tasks? 
+   
+c. Visual encoding / interaction design: Describe the visual encoding and why you decided for it. What interaction types did you use and why?  
+   
+d. Algorithm design: How did you make sure that the computational complexity of your solution is appropriate? What is the bottleneck with respect to performance?
 
 ## Part III: Evaluation (6 Nov 2020, until 11:59 pm)
-tba
+Validate the design of the next group: Group n%6+1
+
+Try to address the threats mentioned in the Munzner nested model for the first three categories (domain, data/task, and visual encoding / interaction) and summarize the person’s answers. 
+
+What possible improvements do you suggest as a result of the validation?
