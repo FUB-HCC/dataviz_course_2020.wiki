@@ -10,19 +10,37 @@ Deploy the visualization so that it is publicly available on the web (e.g. use g
 1. Working prototype on the web
 2. Presentation slides
 
-**Project presentation**
+**Project presentation**<br>
 Each group will give a presentation of about 10 minutes.
 * We will have live project presentations with slides in English. 
 * This includes the demonstration of the prototype and the design decisions. 
 * Please divide up the presentation to make sure that all group members actively take part.
 * After the presentations we will have 5 minutes for questions.
 
-**Grading**
-We will evaluate the following aspects:
+**Grading**<br>
+During the presentation we will evaluate the following aspects:
 1. Question(s) addressed (clarity and quality)
 2. Data preparation (choice of external data source, data wrangling, handling of missing data)
 3. Design (visual encoding / interaction)
 4. Presentation (structure, clarity)
+
+After the presentation we will have a closer look at:
+1. Novelty (does a very similar solution exist?)
+2. Visualization and interaction design
+3. Linking of views
+
+Additional points can be earned through:
+* Advanced interaction techniques
+* Novel visualization elements
+* Effective multi-view coordination
+* Thoughtful and elegant graphic design
+* Engaging exploration experience
+
+Point deductions can result from:
+* Standard solutions very similar to existing ones
+* Ineffective visual encodings
+* Confusing interface design or unhelpful interactions
+* Lack of exploratory interaction techniques
 
 ## Part II: Documentation (6 Nov 2020, until 11:59 pm)
 tba
