@@ -55,6 +55,7 @@ After the presentation we will have a closer look at:
 * Project documentation as `README.md` in your GitHub repository master branch
 * Screencast embedded in the documentation
 
+### Project documentation
 Describe the concept of your interactive visualization in your own words.
 In addition, for a formal description of the design decisions, use the “Four Nested Levels of Visualization Design” by Munzner:   
    
