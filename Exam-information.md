@@ -66,6 +66,9 @@ c. Visual encoding / interaction design: Describe the visual encoding and why yo
    
 d. Algorithm design: How did you make sure that the computational complexity of your solution is appropriate? What is the bottleneck with respect to performance?
 
+### Screencast
+The screencast should, different than the project presentation, give a short introduction in the visualization and serve as a teaser as well as a user guide. 
+
 ## Part III: Evaluation (6 Nov 2020, until 11:59 pm)
 Evaluate the design of the "next" group: `Group No. (n%6+1)`
 
