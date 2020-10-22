@@ -56,7 +56,7 @@ After the presentation we will have a closer look at:
 * Screencast embedded in the documentation
 
 ### Project documentation
-Describe the concept of your interactive visualization in your own words. Do not forget to describe your data sources incl. their license information. Mention possible improvements for your project (if you had more time).
+Describe the concept of your interactive visualization in your own words. Do not forget to describe your data sources incl. their license information. Mention possible improvements for your project (if you had more time). If you used other libraries or frameworks other than Altair please explain why briefly.
 
 In addition, for a formal description of the design decisions, use the “Four Nested Levels of Visualization Design” by Munzner:   
    
