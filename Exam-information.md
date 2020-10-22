@@ -55,7 +55,8 @@ After the presentation we will have a closer look at:
 * Project documentation as `README.md` in your GitHub repository master branch
 * Screencast embedded in the documentation
 
-Describe the interactive visualization and your design decisions using the “Four Nested Levels of Visualization Design” by Munzner:   
+Describe the concept of your interactive visualization in your own words.
+In addition, for a formal description of the design decisions, use the “Four Nested Levels of Visualization Design” by Munzner:   
    
 a. Domain problem characterization: Describe the domain situation, i.e., what is the group of target users, their domain of interest, their questions, and their data.
    
