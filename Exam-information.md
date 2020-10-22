@@ -50,9 +50,11 @@ After the presentation we will have a closer look at:
 * Confusing interface design or unhelpful interactions
 
 ## Part II: Documentation (6 Nov 2020, until 11:59 pm)
-Describe your design decisions as stated below within the `README.md` of your GitHub repository.
 
-Describe the purpose of the visualization and your design decisions using the “Four Nested Levels of Visualization Design” by Munzner:   
+**Deliverables**
+Project documentation as `README.md` in your GitHub repository
+
+Describe the interactive visualization and your design decisions using the “Four Nested Levels of Visualization Design” by Munzner:   
    
 a. Domain problem characterization: Describe the domain situation, i.e., what is the group of target users, their domain of interest, their questions, and their data.
    
