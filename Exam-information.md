@@ -52,7 +52,8 @@ After the presentation we will have a closer look at:
 ## Part II: Documentation (6 Nov 2020, until 11:59 pm)
 
 **Deliverables**
-Project documentation as `README.md` in your GitHub repository
+* Project documentation as `README.md` in your GitHub repository master branch
+* Screencast embedded in the documentation
 
 Describe the interactive visualization and your design decisions using the “Four Nested Levels of Visualization Design” by Munzner:   
    
@@ -66,6 +67,9 @@ d. Algorithm design: How did you make sure that the computational complexity of 
 
 ## Part III: Evaluation (6 Nov 2020, until 11:59 pm)
 Evaluate the design of the "next" group: `Group No. (n%6+1)`
+
+**Deliverables**
+* Documentation as `EVALUATION.md` in your GitHub repository master branch
 
 Try out the online prototype. From the presentation video, get more information on the target group etc.
 
