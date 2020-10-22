@@ -56,7 +56,8 @@ After the presentation we will have a closer look at:
 * Screencast embedded in the documentation
 
 ### Project documentation
-Describe the concept of your interactive visualization in your own words. Do not forget to describe your data sources.
+Describe the concept of your interactive visualization in your own words. Do not forget to describe your data sources incl. their license information. Mention possible improvements for your project (if you had more time).
+
 In addition, for a formal description of the design decisions, use the “Four Nested Levels of Visualization Design” by Munzner:   
    
 a. Domain problem characterization: Describe the domain situation, i.e., what is the group of target users, their domain of interest, their questions, and their data.
