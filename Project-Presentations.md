@@ -6,7 +6,7 @@ For more information, refer to [Exam Information](Exam-information).
 
 13:15&#09;Group 3: _COVID-19 Prediction visualization_
 
-13:30&#09;Group 6: _Sentiment analysis from twitter data during COVID pandemic_
+13:30&#09;Group 6: _Twitter & Coronavirus: A conversation analysis _
 
 13:45&#09;Group 5: _Impact of lockdown restrictions on mobility behaviour and COVID cases_
 
