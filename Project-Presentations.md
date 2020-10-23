@@ -14,5 +14,5 @@ For more information, refer to [Exam Information](Exam-information).
 
 14:15&#09;Group 4: _Influence of COVID-19 on flights and shippings, also further consequences_ https://brunottonurb.github.io/datavis/
 
-14:30&#09;Group 3: _COVID-19 Prediction visualization_ 
+14:30&#09;Group 3: _COVID-19 Prediction visualization_ (no link)
 
