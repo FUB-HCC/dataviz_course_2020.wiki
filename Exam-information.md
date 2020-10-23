@@ -72,7 +72,12 @@ d. Algorithm design: How did you make sure that the computational complexity of 
 The screencast should, different than the project presentation, give a short introduction in the visualization and serve as a teaser as well as a user guide. It should be around 3 minutes in length.
 
 ## Part III: Evaluation (6 Nov 2020, until 11:59 pm)
-Evaluate the design of the "next" group: `Group No. (n%6+1)`
+Evaluate the design of the "next" group:
+* Group 1 evaluates group 2
+* Group 2 evaluates group 4
+* Group 4 evaluates group 5
+* Group 5 evaluates group 6
+* Group 6 evaluates group 1
 
 ### Deliverables
 * Documentation as `EVALUATION.md` in your GitHub repository master branch
