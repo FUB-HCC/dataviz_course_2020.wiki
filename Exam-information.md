@@ -10,7 +10,7 @@ The exam consists of three parts:
 
 ## Part I: Interactive prototype (Friday, 23 Oct 2020, 1pm to 3 pm)
 Design and implement an interactive visualization using the Altair library based on the COVID-19 data provided in the course as well as (optional) additional datasource(s). 
-Deploy the visualization so that it is publicly available on the web (e.g. use github Pages).
+Deploy the visualization so that it is publicly available on the web (e.g. use Github Pages).
 
 ### Deliverables
 1. Link to working prototype on the web
