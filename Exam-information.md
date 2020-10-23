@@ -12,18 +12,18 @@ The exam consists of three parts:
 Design and implement an interactive visualization using the Altair library based on the COVID-19 data provided in the course as well as (optional) additional datasource(s). 
 Deploy the visualization so that it is publicly available on the web (e.g. use github Pages).
 
-**Deliverables**
+### Deliverables
 1. Link to working prototype on the web
 2. Presentation slides
 
-**Project presentation**<br>
+### Project presentation
 Each group will give a presentation of about 10 minutes.
 * We will have live project presentations with slides in English. 
 * This includes the demonstration of the prototype and the design decisions. 
 * Please divide up the presentation to make sure that all group members actively take part.
 * After the presentations we will have 5 minutes for questions.
 
-**Grading**<br>
+### Grading
 During the presentation we will evaluate the following aspects:
 1. Question(s) addressed (clarity and quality)
 2. Data preparation (choice of external data source, data wrangling, handling of missing data)
@@ -51,7 +51,7 @@ After the presentation we will have a closer look at:
 
 ## Part II: Documentation (6 Nov 2020, until 11:59 pm)
 
-**Deliverables**
+### Deliverables
 * Project documentation as `README.md` in your GitHub repository master branch
 * Screencast embedded in the documentation
 
@@ -74,7 +74,7 @@ The screencast should, different than the project presentation, give a short int
 ## Part III: Evaluation (6 Nov 2020, until 11:59 pm)
 Evaluate the design of the "next" group: `Group No. (n%6+1)`
 
-**Deliverables**
+### Deliverables
 * Documentation as `EVALUATION.md` in your GitHub repository master branch
 
 Try out the online prototype. From the presentation video, get more information on the target group etc.
