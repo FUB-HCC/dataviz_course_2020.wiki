@@ -52,7 +52,7 @@ After the presentation we will have a closer look at:
 ## Part II: Documentation (6 Nov 2020, until 11:59 pm)
 
 ### Deliverables
-* Project documentation as `README.md` in your GitHub repository master branch
+* Project documentation as `README.md` in your GitHub repository master branch (~1500 words)
 * Screencast embedded in the documentation
 
 ### Project documentation
@@ -80,7 +80,7 @@ Evaluate the design of the "next" group:
 * Group 6 evaluates group 1
 
 ### Deliverables
-* Documentation as `EVALUATION.md` in your GitHub repository master branch
+* Documentation as `EVALUATION.md` in your GitHub repository master branch (~500 to 1000 words)
 
 Try out the online prototype. From the presentation video, get more information on the target group etc.
 
