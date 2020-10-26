@@ -10,7 +10,7 @@ For more information, refer to [Exam Information](Exam-information).
 
 13:45&#09;Group 1: _The impact of COVID-19 on stock markets_ https://yaozheng600.github.io/DataViz_course_2020/
 
-14:00&#09;Group 2: _Economic Impact of COVID-19_ https://rmarzahn.github.io/
+14:00&#09;Group 2: _Unemployment in Germany during COVID-19_ https://rmarzahn.github.io/
 
 14:15&#09;Group 4: _Influence of COVID-19 on flights and shippings, also further consequences_ https://brunottonurb.github.io/datavis/
 
